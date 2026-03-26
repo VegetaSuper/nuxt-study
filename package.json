@@ -1,0 +1,26 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "format": "prettier --write \"app/**/*.{js,ts,vue,html,css,scss}\" \"server/**/*.{js,ts}\""
+  },
+  "dependencies": {
+    "@element-plus/nuxt": "1.1.5",
+    "@nuxtjs/supabase": "2.0.4",
+    "dayjs": "^1.11.20",
+    "lodash-unified": "^1.0.3",
+    "nuxt": "^4.4.2",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1",
+    "sass": "^1.98.0"
+  }
+}
